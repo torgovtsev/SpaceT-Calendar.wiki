@@ -3,7 +3,7 @@ TeamCalendar Project source code tree is located here. Project Vision is located
 
 Clone command:
 
-git clone https://github.com/torgovtsev/teamcalendar.git
+`git clone https://github.com/torgovtsev/teamcalendar.git`
 
 # IDE and Plugins
 Base IDE for project is Eclipse IDE for Java EE Developers. Please [download](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/lunasr2) correct version for Win32 or Win64
