@@ -1,7 +1,5 @@
 **[Home](https://github.com/torgovtsev/teamcalendar/wiki/Home)**
 
 * [Data Layer](https://github.com/torgovtsev/teamcalendar/wiki/Data-Layer)
-
-        * [User management](https://github.com/torgovtsev/teamcalendar/wiki/User-Management)
-
-        * [User registration](https://github.com/torgovtsev/teamcalendar/wiki/User-Registration)
+    * [User management](https://github.com/torgovtsev/teamcalendar/wiki/User-Management)
+    * [User registration](https://github.com/torgovtsev/teamcalendar/wiki/User-Registration)
