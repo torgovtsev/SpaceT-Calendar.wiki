@@ -17,7 +17,7 @@ E-mail is uniquie and registration functionality should verify that e-mail is fr
 
 Password should be typed in secure way (hidden with asterics or dots). There should be also secure password confitmation input field. Password should be hashed before storing it in database (or other persistent storage).
 
-User should also type in secret question. Answer to this questions should be typed in secure way (like password and password confirmation). Secret question and answer are used for password restore functionality inside separate [user-story](https://github.com/torgovtsev/teamcalendar/wiki/User-Registration). Answer to secret question should be hashed (no plain-text storage for it).
+User should also type in secret question. Answer to this questions should be typed in secure way (like password and password confirmation). Secret question and answer are used for password restore functionality inside separate [user-story](https://github.com/torgovtsev/teamcalendar/wiki/User-Stories.Restore-password). Answer to secret question should be hashed (no plain-text storage for it).
 
 ![act User registraion](http://s001.radikal.ru/i194/1311/83/cd7f9e022703.png)
 
