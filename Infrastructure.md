@@ -1,4 +1,4 @@
-[Home](https://github.com/torgovtsev/teamcalendar/wiki/Home)
+**[Home](https://github.com/torgovtsev/teamcalendar/wiki/Home)**
 
 # Source code location
 TeamCalendar Project source code tree is located here. Project Vision is located here
