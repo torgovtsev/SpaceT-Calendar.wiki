@@ -1,4 +1,4 @@
-**[Home](https://github.com/torgovtsev/teamcalendar/wiki/User-stories.User-Management)**
+**[Home](https://github.com/torgovtsev/teamcalendar/wiki/Home)**
 
 
 * [User management](https://github.com/torgovtsev/teamcalendar/wiki/User-stories.User-Management)
