@@ -1,4 +1,4 @@
-Welcome to the TeamCalendar wiki!
+Welcome to the SpaceT Calendar wiki!
 
 * [Infrastructure](https://github.com/torgovtsev/teamcalendar/wiki/Infrastructure)
 * [User Stories](https://github.com/torgovtsev/teamcalendar/wiki/User-Stories)
