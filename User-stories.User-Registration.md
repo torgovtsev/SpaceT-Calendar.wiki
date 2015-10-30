@@ -13,6 +13,7 @@ There should exist a way of registering new users within the application. User s
 8. Sex
 9. **Age**
 10. Country (dropdown)
+
 E-mail is uniquie and registration functionality should verify that e-mail is free (no more users with the same e-mail already present in system) "on-fly" (see example [here](https://passport.yandex.ru/passport?mode=simplereg&require_hint=1&retpath=https%3A%2F%2Fmail.yandex.ru%2F%3Forigin%3Dhome_ru_l&origin=home_ru_l) and try to type something into "Login" input field to see the idea)
 
 Password should be typed in secure way (hidden with asterics or dots). There should be also secure password confitmation input field. Password should be hashed before storing it in database (or other persistent storage).
