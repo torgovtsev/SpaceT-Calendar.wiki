@@ -1,7 +1,7 @@
 **[Home](https://github.com/torgovtsev/teamcalendar/wiki/Home) > [Infrastructure](https://github.com/torgovtsev/teamcalendar/wiki/Infrastructure)**
 
 
-# Auto-generation entiites
+# Auto-generation entities
 
 * Open perspective: Hibernate
 
