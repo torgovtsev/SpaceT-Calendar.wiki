@@ -3,10 +3,6 @@
 
 # Create Run Configuration
 
-* Create run_liquibase.bat file into Project root folder with following contents:
-
-`mvn liquibase:update -Dliquibase.dropFirst=true`
-
 * Choose "External Tools Configuration" from Run Configuration expandable area into Eclipse:
 
 ![Run configuration](http://s010.radikal.ru/i312/1511/29/35cc1cea33a0.png)
