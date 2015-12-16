@@ -2,4 +2,4 @@
 
 Data layer for Calendar event:
 
-![Calendar event](http://i056.radikal.ru/1511/5f/9eab69d2cc0c.png)
+![Calendar event](http://s018.radikal.ru/i522/1512/69/5c02a3ab01a0.png)
